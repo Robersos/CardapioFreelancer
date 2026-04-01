@@ -1,0 +1,139 @@
+body{
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     margin: 0;
+     padding: 0;
+}
+
+header{
+    background-color: greenyellow;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.banner{
+    text-shadow: 2px 2px 4px rgba(0,0, 0, 0.5);
+}
+
+.banner h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.banner p {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+main{
+    width: 80%;
+    margin: 2rem auto;
+}
+
+#titserv{
+   font-size: 2rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    background-color: aqua;
+    border-radius: 8px;
+
+
+}
+
+
+.servico{
+    background-color: lightgreen;
+    border-radius: 8px;
+    padding:0.5rem;
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.servico h3{
+    background-color: white;
+    padding:2rem;
+    border-radius: 8px;
+
+}
+
+.preco{
+    font-weight: bolder;
+    padding-bottom: 1rem;
+
+}
+
+.adicionar {
+    background-color: white;
+    color: green;
+    border: none;
+    padding: 0.5rem 1em;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bolder;
+}
+#contratos {
+    background-color: #e0e0e0;
+    padding: 1rem;
+    border-radius: 8px;
+
+}
+
+#lista-contratos {
+    list-style: none;
+    padding: 0;
+}
+
+#finalizar-pedido {
+    background-color: lightgreen;
+    border: none;
+    color: #333;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#contato {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.rede-sociais a {
+    background-color: lightgreen;
+    color: #333;
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    text-decoration: none;
+    margin: 0.5rem
+}
+
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background-color: #333;
+    color: #fff;
+}
+
+@media (min-width: 768px) {
+    main {
+        width: 70%;
+    }
+
+#servicos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.servico {
+    width: 250px;
+}
+    
+
+}
+
